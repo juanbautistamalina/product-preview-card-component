@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3em 0;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 100%);
+  width: 90%;
+  max-width: 350px;
+  border-radius: 3%;
+}
+
+.product-card .info {
+  padding: 0 2em 2em;
+}
+
+.product-card picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3% 3% 0 0;
+}
+
+.product-card .category {
+  color: hsl(228, 12%, 48%);
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-weight: 500;
+  padding: 1.2em 0 0;
+}
+
+.product-card .title {
+  font-size: 2.3em;
+  color: hsl(212, 21%, 14%);
+  font-family: "Fraunces", serif;
+}
+
+.product-card .description {
+  color: hsl(228, 12%, 48%);
+  line-height: 1.5em;
+  font-weight: 500;
+}
+
+.product-card .prices {
+  display: flex;
+  align-items: center;
+  padding: 1.5em 0 1.5em;
+  gap: 1em;
+}
+
+.product-card .prices .new-price {
+  color: hsl(158, 36%, 37%);
+  font-weight: bold;
+  font-size: 2em;
+  font-family: "Fraunces", serif;
+}
+
+.product-card .prices .old-price {
+  text-decoration: line-through;
+  color: hsl(228, 12%, 48%);
+  font-weight: 500;
+}
+
+.product-card .button {
+  background-color: hsl(158, 36%, 37%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1em;
+  color: hsl(0, 0%, 100%);
+  gap: 1em;
+  cursor: pointer;
+  border-radius: 0.6em;
+  font-weight: bold;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.product-card .button:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+
+@media (min-width: 768px) {
+  main {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  .product-card {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr;
+    max-width: 700px; /* antes 600px */
+  }
+
+  .product-card .info {
+    padding: 0 2.5em 2.5em;
+  }
+
+  .product-card .category {
+    padding-top: 2em;
+  }
+
+  .product-card picture img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 3% 0 0 3%;
+  }
+
+  .product-card .title {
+    font-size: 3.2em;
+  }
+
+  .product-card .description {
+    font-size: 1.2em;
+  }
+}
